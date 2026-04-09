@@ -1,0 +1,62 @@
+/* ═══════════════════════════════════════════════════════════════
+ *  CCXT Extractor — Chart Stylesheet
+ *  Edit colors here to re-theme the entire app.
+ *  Reload at runtime by restarting the application.
+ * ═══════════════════════════════════════════════════════════════ */
+
+QMainWindow {
+    background: #131722;
+}
+
+/* ── Chart Widget — */
+
+ChartWidget {
+    /* Background */
+    qproperty-colorBg:          #131722;
+    qproperty-colorPanelBg:     #1e222d;
+
+    /* Grid */
+    qproperty-colorGrid:        #2a2e39;
+    qproperty-colorGridSub:     #222630;
+    qproperty-colorAxisLine:    #363a45;
+
+    /* Text */
+    qproperty-colorText:        #787b86;
+    qproperty-colorTextBright:  #d1d4dc;
+
+    /* Candles */
+    qproperty-colorBull:        #26a69a;
+    qproperty-colorBear:        #ef5350;
+    qproperty-colorBullDim:     rgba(38, 166, 154, 60);
+    qproperty-colorBearDim:     rgba(239, 83, 80, 60);
+
+    /* Price guide */
+    qproperty-colorGuideBull:   #059669;
+    qproperty-colorGuideBear:   #dc2626;
+
+    /* Crosshair */
+    qproperty-colorCrosshair:   #9598a1;
+    qproperty-colorTooltipBg:   rgba(30, 34, 45, 220);
+    qproperty-colorLabelBg:     #363a45;
+
+    /* Volume */
+    qproperty-colorVolLine:     rgba(100, 181, 246, 160);
+    qproperty-colorVolFillTop:  rgba(100, 181, 246, 50);
+    qproperty-colorVolFillBot:  rgba(100, 181, 246, 8);
+
+    /* Whale markers */
+    qproperty-colorWhaleBuy:      rgba(0, 230, 118, 180);
+    qproperty-colorWhaleSell:     rgba(255, 82, 82, 180);
+    qproperty-colorMegaWhale:     rgba(255, 215, 0, 220);
+    qproperty-colorWhaleRing:     rgba(255, 255, 255, 100);
+
+    /* Momentum histogram */
+    qproperty-colorMomentumBuy:   rgba(38, 166, 154, 140);
+    qproperty-colorMomentumSell:  rgba(239, 83, 80, 140);
+    qproperty-colorMomentumLine:  rgba(156, 39, 176, 160);
+    qproperty-colorFlowZeroLine:  rgba(120, 123, 134, 80);
+
+    /* Font */
+    qproperty-fontFamily:       "sans-serif";
+    qproperty-fontSize:         11;
+}

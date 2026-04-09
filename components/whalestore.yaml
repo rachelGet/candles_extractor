@@ -1,0 +1,19 @@
+apiVersion: dapr.io/v1alpha1
+kind: Component
+metadata:
+  name: whalestore
+  namespace: default
+spec:
+  type: state.sqlserver
+  version: v1
+  metadata:
+    - name: connectionString
+      value: "server=127.0.0.1,1433;user id=sa;password=${PASSWORD_SQL};database=tradingdb;TrustServerCertificate=true;"
+    - name: tableName
+      value: "whales"
+    - name: keyType
+      value: "string"
+    - name: keyLength
+      value: "200"
+scopes:
+  - ccxtextractor
